@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Банкротство под ключ — Казань, Татарстан</title>
+  <meta name="description" content="Списываем долги законно по 127‑ФЗ. Бесплатная консультация. Казань и вся РФ.">
+  <style>
+    :root{
+      --bg:#ffffff;
+      --muted:#f5f6f8;
+      --text:#0f172a;
+      --sub:#475569;
+      --brand:#111827;
+      --accent:#0ea5e9;
+      --ok:#16a34a;
+      --ring: 0 0 0 4px rgba(14,165,233,.25);
+      --shadow: 0 10px 30px rgba(2, 6, 23, .08);
+      --radius: 16px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:linear-gradient(#fafafa,#fff);color:var(--text);font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,'Noto Sans',sans-serif;line-height:1.5}
+    .container{max-width:1120px;margin:0 auto;padding:0 16px}
+    .header{position:sticky;top:0;background:rgba(255,255,255,.8);backdrop-filter:saturate(180%) blur(10px);border-bottom:1px solid #e5e7eb;z-index:20}
+    .nav{display:flex;align-items:center;justify-content:space-between;height:64px}
+    .brand{display:flex;gap:12px;align-items:center}
+    .brand-badge{width:36px;height:36px;border-radius:12px;background:var(--brand);color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}
+    .muted{color:var(--sub);font-size:12px}
+    .btn{display:inline-flex;align-items:center;justify-content:center;height:44px;padding:0 18px;border-radius:12px;border:1px solid #e5e7eb;background:#111827;color:#fff;font-weight:600;cursor:pointer;box-shadow:var(--shadow);text-decoration:none}
+    .btn.light{background:#fff;color:#111827}
+    .btn:focus{outline:none;box-shadow:var(--ring)}
+    .grid{display:grid;gap:24px}
+    .hero{background:#fff;border-bottom:1px solid #e5e7eb}
+    .hero-wrap{padding:40px 0}
+    @media(min-width:900px){.hero-wrap{padding:72px 0}.grid-2{grid-template-columns:1fr 1fr}}
+    .badge{display:inline-flex;align-items:center;height:28px;padding:0 10px;background:#0f172a;color:#fff;border-radius:999px;font-size:12px;font-weight:600}
+    h1{font-size:34px;line-height:1.15;margin:8px 0 0}
+    h1 .muted-line{display:block;color:#64748b;font-weight:800}
+    .list{margin:16px 0 0;padding:0;list-style:none}
+    .list li{display:flex;gap:8px;align-items:center}
+    .check{width:18px;height:18px;flex:0 0 18px;color:var(--ok)}
+    .hero-cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .pill{display:inline-flex;gap:6px;align-items:center;color:#475569;font-size:14px;margin-top:12px}
+    .card{border:1px solid #e5e7eb;border-radius:var(--radius);background:#fff;box-shadow:var(--shadow)}
+    .card h3{margin:0 0 6px;font-size:18px}
+    .card .sub{color:var(--sub);font-size:14px}
+    .features{background:var(--muted);border-top:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb}
+    .features .grid-4{display:grid;gap:16px}
+    @media(min-width:900px){.features .grid-4{grid-template-columns:repeat(4,1fr)}}
+    .section{padding:48px 0}
+    .title{text-align:center;margin-bottom:24px}
+    .title h2{margin:0;font-size:28px}
+    .title p{margin:8px auto 0;max-width:720px;color:var(--sub)}
+    .steps{display:grid;gap:16px}
+    @media(min-width:900px){.steps{grid-template-columns:repeat(3,1fr)}}
+    .step .small{color:#6b7280;font-size:12px;font-weight:700;letter-spacing:.08em;text-transform:uppercase}
+    .calc{display:grid;gap:24px}
+    @media(min-width:900px){.calc{grid-template-columns:1fr 1fr}}
+    label{font-size:12px;color:#374151}
+    input,select,textarea{height:42px;width:100%;border:1px solid #e5e7eb;border-radius:12px;padding:0 12px;background:#fff;font:inherit}
+    textarea{height:96px;padding:10px 12px;resize:vertical}
+    .hint{background:#f8fafc;border:1px dashed #e2e8f0;border-radius:12px;padding:12px;font-size:14px;color:#334155;margin-top:12px}
+    .faq details{border:1px solid #e5e7eb;border-radius:12px;padding:12px;background:#fff}
+    .faq summary{cursor:pointer;font-weight:600}
+    .cta{background:#0f172a;color:#fff}
+    .cta .pill{color:#cbd5e1}
+    .footer{border-top:1px solid #e5e7eb;font-size:14px}
+    .row{display:grid;gap:16px;grid-template-columns:1fr 1fr}
+    @media(max-width:640px){.row{grid-template-columns:1fr}}
+    .agree{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:#475569}
+    .link{color:#0ea5e9;text-decoration:underline;cursor:pointer}
+    .success{display:none;align-items:center;gap:8px;color:#16a34a;font-weight:600}
+    .hidden{display:none!important}
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="brand">
+        <div class="brand-badge">Б</div>
+        <div>
+          <div style="font-weight:700;line-height:1">Банкротство под ключ</div>
+          <div class="muted">Казань · Татарстан</div>
+        </div>
+      </div>
+      <div style="display:flex;gap:8px;align-items:center">
+        <span class="muted" style="display:none" id="work-geo">Работаем по РФ</span>
+        <a href="tel:+78000000000" class="btn light" id="header-phone">+7 (800) 000‑00‑00</a>
+        <a href="#lead" class="btn">Бесплатная консультация</a>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-wrap grid grid-2">
+        <div>
+          <span class="badge">Легально · Надёжно · Конфиденциально</span>
+          <h1>Списываем долги законно по 127‑ФЗ <span class="muted-line">Банкротство граждан и бизнеса</span></h1>
+          <ul class="list">
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>Без предоплаты — оплата по этапам</li>
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>От 4 до 12 месяцев — под ключ</li>
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>Защита имущества и грамотная стратегия</li>
+          </ul>
+          <div class="hero-cta">
+            <a href="#lead" class="btn">Получить консультацию</a>
+            <a href="#calculator" class="btn light">Узнать стоимость</a>
+          </div>
+          <div class="pill"><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>4.9/5 по отзывам</div>
+        </div>
+        <div>
+          <div class="card" style="padding:20px">
+            <h3 style="text-align:center">Бесплатная консультация</h3>
+            <form class="lead-form" id="lead-form-hero">
+              <div class="row">
+                <div>
+                  <label for="name1">Ваше имя</label>
+                  <input id="name1" name="name" placeholder="Иван" required>
+                </div>
+                <div>
+                  <label for="phone1">Телефон</label>
+                  <input id="phone1" name="phone" placeholder="+7 (___) ___‑__‑__" required>
+                </div>
+              </div>
+              <div class="row">
+                <div>
+                  <label for="debt1">Примерная сумма долга</label>
+                  <input id="debt1" name="debt" placeholder="например, 1 200 000 ₽">
+                </div>
+                <div>
+                  <label for="channel1">Способ связи</label>
+                  <select id="channel1" name="channel">
+                    <option>Телефон</option>
+                    <option>WhatsApp</option>
+                    <option>Telegram</option>
+                    <option>Электронная почта</option>
+                  </select>
+                </div>
+              </div>
+              <div>
+                <label for="msg1">Коротко опишите ситуацию</label>
+                <textarea id="msg1" name="message" placeholder="Банки/МФО, исполнительные листы, приставы…"></textarea>
+              </div>
+              <div class="agree" style="margin-top:8px">
+                <input id="agree1" type="checkbox" required>
+                <label for="agree1">Согласен(на) на обработку персональных данных и условиями <span class="link" data-open="pp">Политики конфиденциальности</span>.</label>
+              </div>
+              <button class="btn" style="width:100%;margin-top:10px" type="submit">Отправить заявку</button>
+              <p class="muted" style="text-align:center;margin-top:8px">Нажимая «Отправить», вы соглашаетесь с условиями обработки ПДн.</p>
+              <div class="success" id="s1"><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>Заявка отправлена. Перезвоним в ближайшее время.</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features -->
+    <section class="features section">
+      <div class="container">
+        <div class="grid-4">
+          <div class="card" style="padding:16px;display:flex;gap:10px">
+            <div><strong>Лицензированный АУ</strong><div class="sub">Практикующий арбитражный управляющий</div></div>
+          </div>
+          <div class="card" style="padding:16px;display:flex;gap:10px">
+            <div><strong>Работаем по РФ</strong><div class="sub">Казань, Татарстан и регионы</div></div>
+          </div>
+          <div class="card" style="padding:16px;display:flex;gap:10px">
+            <div><strong>100+ дел</strong><div class="sub">Граждане и юрлица</div></div>
+          </div>
+          <div class="card" style="padding:16px;display:flex;gap:10px">
+            <div><strong>Быстрый старт</strong><div class="sub">Аудит за 24 часа</div></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Steps -->
+    <section class="section">
+      <div class="container">
+        <div class="title">
+          <h2>Путь к освобождению от долгов</h2>
+          <p>От первой консультации до определения суда о списании долгов.</p>
+        </div>
+        <div class="steps">
+          <div class="card step" style="padding:16px">
+            <div class="small">Шаг 1</div><h3>Аудит ситуации</h3><div class="sub">Собираем данные, оцениваем риски</div>
+          </div>
+          <div class="card step" style="padding:16px">
+            <div class="small">Шаг 2</div><h3>Стратегия</h3><div class="sub">Выбор процедуры и тактики защиты</div>
+          </div>
+          <div class="card step" style="padding:16px">
+            <div class="small">Шаг 3</div><h3>Подготовка</h3><div class="sub">Сбор документов и формирование пакета</div>
+          </div>
+          <div class="card step" style="padding:16px">
+            <div class="small">Шаг 4</div><h3>Подача в суд</h3><div class="sub">Заявление, госпошлина, АУ</div>
+          </div>
+          <div class="card step" style="padding:16px">
+            <div class="small">Шаг 5</div><h3>Процедура</h3><div class="sub">Взаимодействие с кредиторами</div>
+          </div>
+          <div class="card step" style="padding:16px">
+            <div class="small">Шаг 6</div><h3>Списание долгов</h3><div class="sub">Определение суда, чистый лист</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Calculator -->
+    <section class="section" id="calculator">
+      <div class="container calc">
+        <div>
+          <div class="title" style="text-align:left">
+            <h2>Сколько это стоит?</h2>
+            <p>Точная стоимость зависит от вашей ситуации. Оценим бесплатно за 10 минут.</p>
+          </div>
+          <ul class="list">
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>Фиксированная цена по договору</li>
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>Рассрочка и поэтапная оплата</li>
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>Опция «без предоплаты»</li>
+          </ul>
+        </div>
+        <div class="card" style="padding:16px">
+          <div class="row">
+            <div>
+              <label>Тип клиента</label>
+              <select id="type"><option>Физлицо</option><option>ИП</option><option>ООО/АО</option></select>
+            </div>
+            <div>
+              <label>Сумма долга</label>
+              <input id="sum" placeholder="например, 1 500 000 ₽">
+            </div>
+          </div>
+          <div class="row" style="margin-top:8px">
+            <div>
+              <label>Кол-во кредиторов</label>
+              <input id="cred" placeholder="например, 4">
+            </div>
+            <div>
+              <label>Исп. производство</label>
+              <select id="fssp"><option>Есть</option><option>Нет</option></select>
+            </div>
+          </div>
+          <div class="hint" id="calc-hint">Предварительная оценка: <b>от 49 000 ₽</b> · Срок: <b>6–12 мес.</b></div>
+          <button class="btn" style="width:100%;margin-top:12px" onclick="calc()">Получить точный расчёт</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Cases -->
+    <section class="section" style="background:#f7fafc;border-top:1px solid #e5e7eb;border-bottom:1px solid #e5e7eb">
+      <div class="container">
+        <div class="title">
+          <h2>Недавние результаты</h2>
+          <p>Реальные истории наших клиентов (с согласия).</p>
+        </div>
+        <div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(240px,1fr))">
+          <div class="card" style="padding:16px">
+            <h3>Гражданин, 1.8 млн ₽ долга</h3>
+            <div class="sub">Списали задолженность по картам и МФО, сохранили автомобиль. 8 месяцев.</div>
+          </div>
+          <div class="card" style="padding:16px">
+            <h3>ИП на УСН, 6.4 млн ₽</h3>
+            <div class="sub">Рассрочка оплаты услуг, урегулированы требования ФНС, без субсидиарной.</div>
+          </div>
+          <div class="card" style="padding:16px">
+            <h3>ООО с 5 кредиторами</h3>
+            <div class="sub">Оспорили 2 сделки, избежали субсидиарной ответственности директора.</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section class="section faq">
+      <div class="container grid" style="grid-template-columns:1fr;max-width:800px">
+        <details><summary>Это законно и безопасно?</summary><div class="sub">Да. Процедуры регулируются 127‑ФЗ и АПК РФ. Мы оцениваем риски заранее и сопровождаем на каждом этапе.</div></details>
+        <details><summary>Что с имуществом и единственным жильём?</summary><div class="sub">Единственное жильё не подлежит реализации (с исключениями). Проводим аудит активов и выбираем корректную стратегию.</div></details>
+        <details><summary>Сколько стоит и как оплачивать?</summary><div class="sub">Фиксированная стоимость по договору, возможна рассрочка и оплата по этапам. Итоговая цена зависит от сложности.</div></details>
+        <details><summary>Работаете только в Казани?</summary><div class="sub">Нет, работаем по Татарстану и РФ. Онлайн‑консультации доступны в удобное время.</div></details>
+      </div>
+    </section>
+
+    <!-- CTA + second form -->
+    <section class="cta section" id="lead">
+      <div class="container grid grid-2">
+        <div>
+          <h2 style="margin:0">Готовы обсудить вашу ситуацию?</h2>
+          <p class="pill">Оставьте заявку — перезвоним и предложим план действий.</p>
+          <ul class="list">
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg><a style="color:#fff" href="tel:+78000000000" id="cta-phone">+7 (800) 000‑00‑00</a></li>
+            <li><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>WhatsApp / Telegram</li>
+          </ul>
+        </div>
+        <div>
+          <div class="card" style="padding:20px;background:#fff;color:#0f172a">
+            <h3 style="text-align:center">Бесплатная консультация</h3>
+            <form class="lead-form" id="lead-form-cta">
+              <div class="row">
+                <div>
+                  <label for="name2">Ваше имя</label>
+                  <input id="name2" name="name" placeholder="Иван" required>
+                </div>
+                <div>
+                  <label for="phone2">Телефон</label>
+                  <input id="phone2" name="phone" placeholder="+7 (___) ___‑__‑__" required>
+                </div>
+              </div>
+              <div>
+                <label for="msg2">Коротко опишите ситуацию</label>
+                <textarea id="msg2" name="message" placeholder="Банки/МФО, исполнительные листы, приставы…"></textarea>
+              </div>
+              <div class="agree" style="margin-top:8px">
+                <input id="agree2" type="checkbox" required>
+                <label for="agree2">Согласен(на) с <span class="link" data-open="pp">Политикой конфиденциальности</span>.</label>
+              </div>
+              <button class="btn" style="width:100%;margin-top:10px" type="submit">Отправить заявку</button>
+              <div class="success" id="s2"><svg class="check" viewBox="0 0 24 24" fill="none" stroke="currentColor"><path stroke-width="2" d="M20 6 9 17l-5-5"/></svg>Заявка отправлена. Спасибо!</div>
+            </form>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container" style="padding:16px 0;display:flex;gap:12px;justify-content:space-between;flex-wrap:wrap">
+      <div>© <span id="year"></span> ООО «Пример». ОГРН 0000000000000. ИНН 0000000000. Казань, Республика Татарстан.</div>
+      <div>
+        <span class="link" data-open="pp">Политика конфиденциальности</span> ·
+        <span class="link" data-open="tos">Пользовательское соглашение</span> ·
+        <span class="link" data-open="consent">Согласие на обработку ПДн</span>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Simple modals -->
+  <dialog id="modal-pp" style="max-width:720px;border:none;border-radius:12px;box-shadow:var(--shadow);padding:0">
+    <div style="padding:16px 16px 0;font-weight:700;font-size:18px">Политика конфиденциальности</div>
+    <div style="padding:16px;max-height:60vh;overflow:auto">
+      Этот текст — шаблон. Замените на вашу фактическую политику с реквизитами юрлица, перечнем ПДн, целями и сроками обработки, правами субъекта ПДн и контактами ответственного.
+      <br><br>Оператор ПДн: ООО «Пример», ОГРН 0000000000000, ИНН 0000000000. Адрес: Республика Татарстан, г. Казань …
+    </div>
+    <div style="padding:12px;display:flex;justify-content:flex-end;border-top:1px solid #e5e7eb">
+      <button class="btn light" onclick="document.getElementById('modal-pp').close()">Закрыть</button>
+    </div>
+  </dialog>
+
+  <dialog id="modal-tos" style="max-width:720px;border:none;border-radius:12px;box-shadow:var(--shadow);padding:0">
+    <div style="padding:16px 16px 0;font-weight:700;font-size:18px">Пользовательское соглашение</div>
+    <div style="padding:16px;max-height:60vh;overflow:auto">
+      Разместите здесь условия использования сайта и описания сервиса.
+    </div>
+    <div style="padding:12px;display:flex;justify-content:flex-end;border-top:1px solid #e5e7eb">
+      <button class="btn light" onclick="document.getElementById('modal-tos').close()">Закрыть</button>
+    </div>
+  </dialog>
+
+  <dialog id="modal-consent" style="max-width:720px;border:none;border-radius:12px;box-shadow:var(--shadow);padding:0">
+    <div style="padding:16px 16px 0;font-weight:700;font-size:18px">Согласие на обработку ПДн</div>
+    <div style="padding:16px;max-height:60vh;overflow:auto">
+      Разместите здесь текст согласия на обработку персональных данных, включая цели, срок хранения и порядок отзыва.
+    </div>
+    <div style="padding:12px;display:flex;justify-content:flex-end;border-top:1px solid #e5e7eb">
+      <button class="btn light" onclick="document.getElementById('modal-consent').close()">Закрыть</button>
+    </div>
+  </dialog>
+
+  <script>
+    // Year
+    document.getElementById('year').textContent = new Date().getFullYear();
+
+    // Simple calc teaser
+    function calc(){
+      const sum = (document.getElementById('sum').value||'').replace(/[^0-9]/g,'')*1;
+      const cred = parseInt(document.getElementById('cred').value||'0',10)||0;
+      let price = 49000;
+      if(sum>1000000) price += Math.round((sum-1000000)/300000)*7000;
+      price += cred*3000;
+      document.getElementById('calc-hint').innerHTML = 'Предварительная оценка: <b>от '+price.toLocaleString('ru-RU')+' ₽</b> · Срок: <b>6–12 мес.</b>';
+    }
+
+    // Modals open
+    document.querySelectorAll('.link[data-open]').forEach(el=>{
+      el.addEventListener('click', ()=>{
+        const id = el.getAttribute('data-open');
+        const map = { pp:'modal-pp', tos:'modal-tos', consent:'modal-consent' };
+        const dlg = document.getElementById(map[id]);
+        if(dlg) dlg.showModal();
+      });
+    });
+
+    // Lead forms handler (simulate send)
+    function attachLeadHandler(formId, successId){
+      const form = document.getElementById(formId);
+      const ok = document.getElementById(successId);
+      form.addEventListener('submit', async (e)=>{
+        e.preventDefault();
+        const data = Object.fromEntries(new FormData(form).entries());
+        // TODO: replace with your endpoint. Example:
+        // await fetch('https://YOUR_WEBHOOK_URL', {method:'POST', headers:{'Content-Type':'application/json'}, body:JSON.stringify(data)});
+        ok.style.display='flex';
+        form.querySelector('button[type=\"submit\"]').disabled = true;
+        form.querySelector('button[type=\"submit\"]').textContent = 'Отправлено';
+      });
+    }
+    attachLeadHandler('lead-form-hero','s1');
+    attachLeadHandler('lead-form-cta','s2');
+  </script>
+</body>
+</html>
